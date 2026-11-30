@@ -25,4 +25,4 @@ Cadastro, consulta por CPF (dicionário/hash) e por nome (merge sort + busca bin
 alteração, remoção, listagens ordenadas, agrupamento por cidade, aniversariantes do mês,
 estatísticas (idade média, faixas etárias) e exportação CSV.
 
-Repositório: https://github.com/matheus-tatibano-de-campos/Gest-o-de-Projetos-UNISA
+Repositório: https://github.com/matheus-tatibano-de-campos/Gestao-de-Projetos-UNISA
