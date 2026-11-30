@@ -3,7 +3,7 @@
 Projeto Integrador – Laboratório de Programação (UNISA).
 
 ## Requisitos
-- Python 3.9 ou superior (somente biblioteca padrão; nada a instalar).
+- Python 3.9 ou superior (somente biblioteca padrão).
 
 ## Como executar
 ```bash
